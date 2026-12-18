@@ -19,15 +19,16 @@ The model is trained on *Alice's Adventures in Wonderland* by Lewis Carroll. It 
 
 ```text
 mini-gpt/
-├── config.py              # hyperparameters and device
-├── data.py                # dataset, tokenizer and batch creation
-├── attention.py           # attention head and multi-head attention
-├── transformer_block.py   # FFN and Transformer block
-├── model.py               # language model and generation method
-├── train.py               # training, validation and early stopping
-├── generate.py            # load trained model and generate text
-├── requirements.txt
-├── .gitignore
+├── GPT/
+│   ├── config.py              # hyperparameters and device
+│   ├── data.py                # dataset, tokenizer and batch creation
+│   ├── attention.py           # attention head and multi-head attention
+│   ├── transformer_block.py   # FFN and Transformer block
+│   ├── model.py               # language model and generation method
+│   ├── train.py               # training, validation and early stopping
+│   ├── generate.py            # load trained model and generate text
+│   ├── requirements.txt
+│   └── .gitignore
 └── README.md
 ```
 
@@ -68,7 +69,12 @@ Temperature + softmax + multinomial sampling (generation)
 
 ## How to run
 
-Run these commands from the project directory.
+
+Navigate to the GPT directory.
+
+```bash
+cd GPT
+```
 
 **1. Install dependencies**
 
