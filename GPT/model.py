@@ -6,7 +6,7 @@ from config import device
 from transformer_block import Block
 
 
-#super simple bigram model
+#super simple gpt model
 class GPTLanguageModel(nn.Module):
   def __init__(self,n_embd,num_heads,vocab_size,block_size,n_layers) -> None:
     super().__init__()
